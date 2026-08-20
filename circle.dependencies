@@ -2,17 +2,21 @@
   {
     "repository": "Lewewe/android_hardware_oplus",
     "target_path": "hardware/oplus"
+    "branch": "circle"
   },
   {
     "repository": "android_kernel_oneplus_sm8750",
     "target_path": "kernel/oneplus/sm8750"
+    "branch": "lineage-23.2"
   },
   {
     "repository": "android_kernel_oneplus_sm8750-devicetrees",
     "target_path": "kernel/oneplus/sm8750-devicetrees"
+    "branch": "lineage-23.2"
   },
   {
     "repository": "Lewewe/android_kernel_oneplus_sm8750-modules",
     "target_path": "kernel/oneplus/sm8750-modules"
+    "branch": "circle"
   }
 ]
