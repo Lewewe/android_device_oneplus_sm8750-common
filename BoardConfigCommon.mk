@@ -5,7 +5,7 @@
 #
 
 PRODUCT_SOONG_NAMESPACES += \
-    hardware/qcom-caf/sm8750
+    vendor/qcom-caf/sm8750
 
 COMMON_PATH := device/oneplus/sm8750-common
 
